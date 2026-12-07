@@ -96,6 +96,7 @@ class HFBackend:
             r.prompt_tokens = int(enc["attention_mask"][i].sum())
             r.completion_tokens = n_gen
             replies.append(r)
+        del enc, out
         return replies
 
 

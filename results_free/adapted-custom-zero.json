@@ -1,0 +1,174 @@
+{
+ "contract": "custom",
+ "bench": "data/custom/dev.jsonl",
+ "mode": "zero",
+ "model": "Qwen/Qwen3-0.6B + /content/lab21_free/adapters/free-lora",
+ "backend": "hf",
+ "label": "live",
+ "k": 3,
+ "temperature": 0.7,
+ "n_tasks": 5,
+ "task_ids": [
+  "appointment-seed-25-task-0000-sample-00",
+  "appointment-seed-25-task-0000-sample-01",
+  "appointment-seed-25-task-0000-sample-02",
+  "appointment-seed-25-task-0000-sample-03",
+  "appointment-seed-25-task-0000-sample-04"
+ ],
+ "pass1": 0.4,
+ "pass_k": 0.2,
+ "mean_score": 0.4,
+ "format": null,
+ "prompt_tokens_per_call": 601,
+ "tokens_per_solved": 1528,
+ "wall_s": 6.5,
+ "per_task": {
+  "appointment-seed-25-task-0000-sample-00": 1,
+  "appointment-seed-25-task-0000-sample-01": 0,
+  "appointment-seed-25-task-0000-sample-02": 1,
+  "appointment-seed-25-task-0000-sample-03": 3,
+  "appointment-seed-25-task-0000-sample-04": 1
+ },
+ "n_shots": 0,
+ "trials": [
+  {
+   "task_id": "appointment-seed-25-task-0000-sample-00",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 601,
+   "completion_tokens": 10,
+   "answer": "{\"slot_id\": \"S01\"}"
+  },
+  {
+   "task_id": "appointment-seed-25-task-0000-sample-00",
+   "trial": 1,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 601,
+   "completion_tokens": 10,
+   "answer": "{\"slot_id\": \"S07\"}"
+  },
+  {
+   "task_id": "appointment-seed-25-task-0000-sample-00",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 601,
+   "completion_tokens": 10,
+   "answer": "{\"slot_id\": \"S01\"}"
+  },
+  {
+   "task_id": "appointment-seed-25-task-0000-sample-01",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 601,
+   "completion_tokens": 10,
+   "answer": "{\"slot_id\": \"S01\"}"
+  },
+  {
+   "task_id": "appointment-seed-25-task-0000-sample-01",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 601,
+   "completion_tokens": 10,
+   "answer": "{\"slot_id\": \"S01\"}"
+  },
+  {
+   "task_id": "appointment-seed-25-task-0000-sample-01",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 601,
+   "completion_tokens": 10,
+   "answer": "{\"slot_id\": \"S01\"}"
+  },
+  {
+   "task_id": "appointment-seed-25-task-0000-sample-02",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 601,
+   "completion_tokens": 10,
+   "answer": "{\"slot_id\": \"S01\"}"
+  },
+  {
+   "task_id": "appointment-seed-25-task-0000-sample-02",
+   "trial": 1,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 601,
+   "completion_tokens": 10,
+   "answer": "{\"slot_id\": \"S07\"}"
+  },
+  {
+   "task_id": "appointment-seed-25-task-0000-sample-02",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 601,
+   "completion_tokens": 10,
+   "answer": "{\"slot_id\": \"S01\"}"
+  },
+  {
+   "task_id": "appointment-seed-25-task-0000-sample-03",
+   "trial": 0,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 601,
+   "completion_tokens": 10,
+   "answer": "{\"slot_id\": \"S07\"}"
+  },
+  {
+   "task_id": "appointment-seed-25-task-0000-sample-03",
+   "trial": 1,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 601,
+   "completion_tokens": 10,
+   "answer": "{\"slot_id\": \"S07\"}"
+  },
+  {
+   "task_id": "appointment-seed-25-task-0000-sample-03",
+   "trial": 2,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 601,
+   "completion_tokens": 10,
+   "answer": "{\"slot_id\": \"S07\"}"
+  },
+  {
+   "task_id": "appointment-seed-25-task-0000-sample-04",
+   "trial": 0,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 601,
+   "completion_tokens": 10,
+   "answer": "{\"slot_id\": \"S07\"}"
+  },
+  {
+   "task_id": "appointment-seed-25-task-0000-sample-04",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 601,
+   "completion_tokens": 10,
+   "answer": "{\"slot_id\": \"S01\"}"
+  },
+  {
+   "task_id": "appointment-seed-25-task-0000-sample-04",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 601,
+   "completion_tokens": 10,
+   "answer": "{\"slot_id\": \"S01\"}"
+  }
+ ],
+ "name": "adapted-custom-zero",
+ "adapter": "adapters/free-lora",
+ "adapter_origin": "student",
+ "evaluation": "live"
+}

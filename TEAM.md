@@ -1,27 +1,15 @@
 # LAB 21 · Nhóm
 
-Tên nhóm: [điền] · Lớp: [L3A / L3B] · Repo: [điền tên repo theo SUBMISSION.md]
+Tên nhóm: Hà Minh Thắng (Cá nhân) · Lớp: L34 · Repo: https://github.com/HaMThang/K5-L34-Track3-Day21-HMT-LoRA-SFT-Lab-Student
 
 | STT | Họ và tên | MSSV | Vai trò | Đã nộp link LMS |
 |---|---|---|---|---|
-| 1 | [điền] (trưởng nhóm) | [điền] | [điền] | [có / chưa] |
-| 2 | [điền] | [điền] | [điền] | [có / chưa] |
-| 3 | [điền] | [điền] | [điền] | [có / chưa] |
-
-Nhóm 1 người chỉ cần điền dòng 1. Xoá các dòng không dùng.
+| 1 | Hà Minh Thắng (trưởng nhóm) | 2A202603676 | Toàn bộ các vai trò (CP1–CP4) | https://github.com/HaMThang/K5-L34-Track3-Day21-HMT-LoRA-SFT-Lab-Student |
 
 # Cá nhân
 
-Mỗi thành viên có một mục, đặt tên theo mẫu `## HoVaTen-MSSV` (không dấu).
+## HaMinhThang-2A202603676
 
-## NguyenVanA-2201234
-
-- Checkpoint đã làm: [CP1 / CP2 / CP3 / CP4]
-- Đã làm gì: [viết 2–3 câu]
-- Đóng góp: [số]%
-
-## HoVaTen-MSSV
-
-- Checkpoint đã làm: [điền]
-- Đã làm gì: [viết 2–3 câu]
-- Đóng góp: [số]%
+- Checkpoint đã làm: CP1 / CP2 / CP3 / CP4
+- Đã làm gì: Thực hiện toàn bộ quy trình Lab 21 trên Colab T4 cho nhánh LogiX (mask audit, train LoRA SFT trên `Qwen3-0.6B`, so sánh base vs adapted trên cùng dev task IDs, export GGUF và hoàn thiện báo cáo), đồng thời chạy thử nghiệm nhánh Đường tự do với dữ liệu Day 19.
+- Đóng góp: 100%

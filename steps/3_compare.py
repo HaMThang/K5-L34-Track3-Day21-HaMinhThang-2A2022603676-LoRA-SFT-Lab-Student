@@ -21,6 +21,9 @@ Free track (your benchmark; see labkit/custom.py for the formats):
 import argparse
 import gc
 import json
+import os
+
+os.environ.setdefault("PYTORCH_CUDA_ALLOC_CONF", "expandable_segments:True")
 
 from _common import ROOT, banner
 
@@ -35,7 +38,7 @@ ap.add_argument("--temperature", type=float, default=0.7)
 ap.add_argument("--limit", type=int, help="first N dev tasks per contract")
 ap.add_argument("--many", action="store_true", help="also run many-shot (3 × examples): slower, longer prompts")
 ap.add_argument("--label", default="live", choices=["live", "recorded"])
-ap.add_argument("--batch", type=int, default=16)
+ap.add_argument("--batch", type=int, default=4, help="eval batch size (default 4; lower if OOM)")
 # free track
 ap.add_argument("--bench", help="free track: your benchmark (JSONL / .py / hf:…) → compare on it instead of LogiX")
 ap.add_argument("--data", help="free track: training data, for the base's few-shot examples (default data/custom/train.jsonl)")
